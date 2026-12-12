@@ -1,10 +1,10 @@
-# Alfudu Book (Flutter 3.50.1)
+#  recipe Book (Flutter 3.50.1)
 
 A recipe explorer for the Mobile App Design final project.
 
 | Item | Details |
 | --- | --- |
-| Student name | GShrestha SUmina |
+| Student name | Shrestha Sumina |
 | Student ID | 2024591219 |
 | App name | Recipe Vault |
 | Flutter | 3.50.1, stable channel |
